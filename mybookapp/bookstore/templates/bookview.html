@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Book Details</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #fff0f5;
+            margin: 0;
+            padding: 40px;
+        }
+
+        .book-container {
+            display: flex;
+            flex-wrap: wrap;
+            max-width: 900px;
+            margin: auto;
+            background-color: white;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .book-image {
+            flex: 1 1 300px;
+            padding: 20px;
+            background-color: #ffe6f0;
+            text-align: center;
+        }
+
+        .book-image img {
+            width: 250px;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .book-details {
+            flex: 2 1 500px;
+            padding: 30px;
+        }
+
+        .book-title {
+            font-size: 28px;
+            font-weight: bold;
+            color: #cc0066;
+        }
+
+        .book-author {
+            font-size: 18px;
+            color: #777;
+            margin-top: 5px;
+        }
+
+        .book-description {
+            margin-top: 20px;
+            font-size: 16px;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        .book-price {
+            margin-top: 20px;
+            font-size: 22px;
+            color: #ff3399;
+            font-weight: bold;
+        }
+
+        .add-to-cart-btn {
+            margin-top: 30px;
+            padding: 15px 25px;
+            background-color: #cc0066;
+            color: white;
+            font-size: 18px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        .add-to-cart-btn:hover {
+            background-color: #a1004f;
+        }
+
+        .back-link {
+            display: block;
+            text-align: center;
+            margin-top: 40px;
+            font-weight: bold;
+            color: #cc0066;
+            text-decoration: none;
+        }
+
+        .back-link:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+<div class="book-container">
+    <div class="book-image">
+        <img src="https://d28hgpri8am2if.cloudfront.net/book_images/onix/cvr9780743273565/the-great-gatsby-9780743273565_hr.jpg" alt="Book Cover">
+    </div>
+    <div class="book-details">
+        <div class="book-title">The Great Gatsby</div>
+        <div class="book-author">by F. Scott Fitzgerald</div>
+        <div class="book-description">
+            A classic novel set in the 1920s, telling the story of Jay Gatsby's unrelenting passion and mysterious wealth.
+        </div>
+        <div class="book-price">₹350</div>
+
+        <button class="add-to-cart-btn">🛒 Add to Cart</button>
+    </div>
+</div>
+<a class="back-link" href="index.html">← Back to All Books</a>
+</body>
+</html>
